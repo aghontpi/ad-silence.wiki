@@ -1,3 +1,5 @@
+# How to disable "hibernation" "unused app permissions" on android 11 and above.
+
 1. Go to **app settings**
 2. Scroll down to **'unused apps'** and disable **'Remove permissions and free up space'**
 
