@@ -4,6 +4,8 @@
 
 Android introduced restricted setting on android 13 and above https://support.google.com/android/answer/12623953?sjid=3702608675861705680-AP#allowrestrictedsettings
 
+<img src="https://github.com/aghontpi/ad-silence/assets/18617846/90d45d40-7c37-45fc-b291-14351490c5b1" alt="google info" width="480"/>
+
 ### Kindly follow the steps in the video to fix
 
 - go to app info page,
