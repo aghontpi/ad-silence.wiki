@@ -1,11 +1,15 @@
 # Unable to grant notification permission or Restricted Setting
 
-### Kindly follow the steps in the video
+### Issue
 
+Android introduced restricted setting on android 13 and above https://support.google.com/android/answer/12623953?sjid=3702608675861705680-AP#allowrestrictedsettings
+
+### Kindly follow the steps in the video to fix
+
+- go to app info page,
+- press the three dots on app info page, enable permission.
 
 https://github.com/aghontpi/ad-silence/assets/18617846/db09140a-de60-45d4-aed8-cc6ffedaac50
-
-
 
 
 ***
