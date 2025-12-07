@@ -2,6 +2,9 @@
 
 The **Custom App** feature allows you to extend AdSilence's ad-muting functionality to apps that are not natively supported. By providing the app's package name and a list of keywords to watch for, AdSilence can detect and mute ads in almost any audio application.
 
+<img width="320" height="auto" alt="add-edit-apps-screen" src="https://github.com/user-attachments/assets/d59b3d6d-545f-4016-8672-a9e63ffa7eb1" />
+
+
 ## How to Add a Custom App
 
 1. Open **AdSilence**.
