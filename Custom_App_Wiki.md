@@ -71,4 +71,4 @@ If you wanted to silence ads for Spotify:
 *   **App Name:** `Spotify`
 *   **Package Name:** `com.spotify.music`
 *   **Keywords:** `Advertisement, Spotify, ...`
-*   **Unmute Delay:** `0`
+*   **Unmute Delay:** `280`
