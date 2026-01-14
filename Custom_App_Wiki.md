@@ -10,6 +10,7 @@ The **Custom App** feature allows you to extend AdSilence's ad-muting functional
 1. Open **AdSilence**.
 2. Tap on **Select Apps**.
 3. Scroll down to the bottom and tap **Add Custom App**.
+
 ## Configuration Fields
 
 You will be presented with four fields. Here is how to fill them out:
@@ -46,7 +47,10 @@ You will be presented with four fields. Here is how to fill them out:
     *   Enter keywords separated by commas.
     *   The check is **case-insensitive** (e.g., "advertisement" will match "Advertisement").
     *   AdSilence checks if the notification's Title, Text, or Subtext *contains* any of these keywords.
-*   **Example:** `Advertisement, Sponsored, Buy Now, ...`
+*   **Example:** `Advertisement, Sponsored, Buy Now`
+*   **Special Keyword:**
+    *   **`allow-keyword-empty`**: Use this keyword if the app displays an ad notification that has *no text* (empty Title, Text, and Subtext). AdSilence will mute the audio if it detects a notification from the app where all text fields are empty.
+        *   *Example:* This is used for apps like **Deezer** (see [Issue #325](https://github.com/aghontpi/ad-silence/issues/325)).
 
 ### 4. Unmute Delay (ms)
 
@@ -70,5 +74,5 @@ If you wanted to silence ads for AccuRadio:
 If you wanted to silence ads for Spotify:
 *   **App Name:** `Spotify`
 *   **Package Name:** `com.spotify.music`
-*   **Keywords:** `Advertisement, Spotify, ...`
+*   **Keywords:** `Advertisement, Spotify`
 *   **Unmute Delay:** `280`
