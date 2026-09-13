@@ -8,8 +8,9 @@ The **Custom App** feature allows you to extend AdSilence's ad-muting functional
 ## How to Add a Custom App
 
 1. Open **AdSilence**.
-2. Tap on **Select Apps**.
-3. Scroll down to the bottom and tap **Add Custom App**.
+2. Grant notification access when asked. If Android does not allow it, see [Unable to grant notification permission](Restricted-Setting-or-Unable-to-grant-notification-permission).
+3. Tap on **Select Apps**.
+4. Scroll down to the bottom and tap **Add Custom App**.
 
 ## Configuration Fields
 
